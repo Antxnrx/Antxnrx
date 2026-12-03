@@ -14,7 +14,7 @@ CS student and CEO of Aexiz Solutions in Bangalore. I build web3 protocols, AI a
 | [Floor.eth](https://github.com/Antxnrx/Floor.eth) | Effective-state scanner and onchain enforcement for LayerZero-bridged collateral on Aave V3. Flags positions that have crossed the liquidation threshold but haven't been touched yet. | Demoed at ETHGlobal Mumbai 2026 · [floor.aexiz.in](https://floor.aexiz.in) |
 | [recall](https://github.com/Antxnrx/recall) | Spatial social memory for Even Realities G2 glasses and Telegram. Locations remember who you were with and what was said. | Heads Up Hackathon 2026 · [recall.aexiz.in](https://recall.aexiz.in) |
 | [flowgen](https://github.com/Antxnrx/flowgen) | Places AI voice agents at fixed real-world coordinates. No screen, no body — walk within range and the agent activates; walk away and it releases. | |
-| [loan-approval-mlops](https://github.com/Antxnrx/loan-approval-mlops) | End-to-end MLOps pipeline for loan approval prediction: DVC, MLflow, FastAPI serving, Prometheus/Grafana observability, Docker, Kubernetes. | |
+| [voicelens](https://github.com/Antxnrx/voicelens) | Reads Telegram voice notes on Even Realities G2 glasses. Hold to reply — voice for voice, text for text, in your real voice. 163 tests, 0.2 s transcription on GPU. | Best Telegram integration, Heads Up: Even Realities Hackathon 2026 |
 
 ## Stack
 
