@@ -2,7 +2,7 @@
 
 CS student and CEO of Aexiz Solutions in Bangalore. I build web3 protocols, AI agents, and UI-first full-stack apps — onchain work is the current frontier.
 
-**CEO, [Aexiz Solutions](https://aexiz.in) · 2nd place, ETHGlobal Mumbai / Devcon IX 2026 · Every project below has a live link or repo.**
+**CEO, [Aexiz Solutions](https://aexiz.in) · 2nd place, Free Society Zcash Hackathon · Every project below has a live link or repo.**
 
 **Find me:** [X @whereizanton](https://x.com/whereizanton) · [LinkedIn](https://www.linkedin.com/in/anton-raj-singh/) · antonraj0001@gmail.com
 
@@ -10,7 +10,7 @@ CS student and CEO of Aexiz Solutions in Bangalore. I build web3 protocols, AI a
 
 | Project | What it does | Result |
 |---|---|---|
-| [Mirage](https://github.com/Antxnrx/Mirage) | A send guard for Zcash wallets. Before money leaves the shielded pool, it scores how linkable the exit is — routes shielded when possible, splits and schedules exits inside the pool when it can't. | 2nd place, WebZero Privacy Track · ETHGlobal Mumbai / Devcon IX 2026 |
+| [Mirage](https://github.com/Antxnrx/Mirage) | A send guard for Zcash wallets. Before money leaves the shielded pool, it scores how linkable the exit is — routes shielded when possible, splits and schedules exits inside the pool when it can't. | 2nd place, Free Society Zcash Hackathon |
 | [Floor.eth](https://github.com/Antxnrx/Floor.eth) | Effective-state scanner and onchain enforcement for LayerZero-bridged collateral on Aave V3. Flags positions that have crossed the liquidation threshold but haven't been touched yet. | Demoed at ETHGlobal Mumbai 2026 · [floor.aexiz.in](https://floor.aexiz.in) |
 | [recall](https://github.com/Antxnrx/recall) | Spatial social memory for Even Realities G2 glasses and Telegram. Locations remember who you were with and what was said. | Heads Up Hackathon 2026 · [recall.aexiz.in](https://recall.aexiz.in) |
 | [flowgen](https://github.com/Antxnrx/flowgen) | Places AI voice agents at fixed real-world coordinates. No screen, no body — walk within range and the agent activates; walk away and it releases. | |
